@@ -1,0 +1,2266 @@
+[
+ {
+  "id": 3,
+  "count": 0,
+  "description": "",
+  "link": "https://sea-partners.org/category/charity/",
+  "name": "Charity",
+  "slug": "charity",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Charity Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/charity/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Charity Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/charity/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/charity\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/charity\\/\",\"name\":\"Charity Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/charity\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/charity\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Charity\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Charity Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/charity/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Charity Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/charity/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/charity/",
+      "url": "https://sea-partners.org/category/charity/",
+      "name": "Charity Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/charity/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/charity/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Charity"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/3",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=3"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 26,
+  "count": 40,
+  "description": "",
+  "link": "https://sea-partners.org/category/christianity/",
+  "name": "Christianity",
+  "slug": "christianity",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Christianity Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/christianity/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Christianity Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/christianity/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/christianity\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/christianity\\/\",\"name\":\"Christianity Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/christianity\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/christianity\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Christianity\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Christianity Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/christianity/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Christianity Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/christianity/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/christianity/",
+      "url": "https://sea-partners.org/category/christianity/",
+      "name": "Christianity Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/christianity/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/christianity/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Christianity"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/26",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=26"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "count": 0,
+  "description": "",
+  "link": "https://sea-partners.org/category/donation/",
+  "name": "Donation",
+  "slug": "donation",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Donation Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/donation/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Donation Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/donation/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/donation\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/donation\\/\",\"name\":\"Donation Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/donation\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/donation\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Donation\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Donation Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/donation/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Donation Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/donation/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/donation/",
+      "url": "https://sea-partners.org/category/donation/",
+      "name": "Donation Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/donation/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/donation/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Donation"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/4",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=4"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "count": 2,
+  "description": "",
+  "link": "https://sea-partners.org/category/education/",
+  "name": "Education",
+  "slug": "education",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Education Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/education/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Education Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/education/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/education\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/education\\/\",\"name\":\"Education Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/education\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/education\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Education\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Education Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/education/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Education Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/education/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/education/",
+      "url": "https://sea-partners.org/category/education/",
+      "name": "Education Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/education/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/education/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Education"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/5",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=5"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 27,
+  "count": 14,
+  "description": "",
+  "link": "https://sea-partners.org/category/evangelism/",
+  "name": "Evangelism",
+  "slug": "evangelism",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Evangelism Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/evangelism/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Evangelism Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/evangelism/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/evangelism\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/evangelism\\/\",\"name\":\"Evangelism Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/evangelism\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/evangelism\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Evangelism\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Evangelism Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/evangelism/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Evangelism Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/evangelism/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/evangelism/",
+      "url": "https://sea-partners.org/category/evangelism/",
+      "name": "Evangelism Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/evangelism/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/evangelism/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Evangelism"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/27",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=27"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "count": 0,
+  "description": "",
+  "link": "https://sea-partners.org/category/medical/",
+  "name": "Medical",
+  "slug": "medical",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Medical Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/medical/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Medical Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/medical/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/medical\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/medical\\/\",\"name\":\"Medical Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/medical\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/medical\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Medical\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Medical Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/medical/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Medical Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/medical/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/medical/",
+      "url": "https://sea-partners.org/category/medical/",
+      "name": "Medical Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/medical/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/medical/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Medical"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/6",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=6"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 24,
+  "count": 12,
+  "description": "",
+  "link": "https://sea-partners.org/category/south-sudan-clean-water/",
+  "name": "South Sudan Clean Water",
+  "slug": "south-sudan-clean-water",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>South Sudan Clean Water Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/south-sudan-clean-water/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"South Sudan Clean Water Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/south-sudan-clean-water/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-clean-water\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-clean-water\\/\",\"name\":\"South Sudan Clean Water Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-clean-water\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-clean-water\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"South Sudan Clean Water\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "South Sudan Clean Water Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/south-sudan-clean-water/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "South Sudan Clean Water Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/south-sudan-clean-water/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/south-sudan-clean-water/",
+      "url": "https://sea-partners.org/category/south-sudan-clean-water/",
+      "name": "South Sudan Clean Water Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/south-sudan-clean-water/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/south-sudan-clean-water/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "South Sudan Clean Water"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/24",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=24"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 40,
+  "count": 43,
+  "description": "",
+  "link": "https://sea-partners.org/category/south-sudan-education/",
+  "name": "South Sudan Education",
+  "slug": "south-sudan-education",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>South Sudan Education Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/south-sudan-education/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"South Sudan Education Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/south-sudan-education/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-education\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-education\\/\",\"name\":\"South Sudan Education Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-education\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-education\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"South Sudan Education\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "South Sudan Education Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/south-sudan-education/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "South Sudan Education Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/south-sudan-education/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/south-sudan-education/",
+      "url": "https://sea-partners.org/category/south-sudan-education/",
+      "name": "South Sudan Education Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/south-sudan-education/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/south-sudan-education/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "South Sudan Education"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/40",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=40"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 29,
+  "count": 11,
+  "description": "",
+  "link": "https://sea-partners.org/category/south-sudan-evangelism/",
+  "name": "South Sudan Evangelism",
+  "slug": "south-sudan-evangelism",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>South Sudan Evangelism Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/south-sudan-evangelism/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"South Sudan Evangelism Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/south-sudan-evangelism/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-evangelism\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-evangelism\\/\",\"name\":\"South Sudan Evangelism Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-evangelism\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-evangelism\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"South Sudan Evangelism\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "South Sudan Evangelism Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/south-sudan-evangelism/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "South Sudan Evangelism Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/south-sudan-evangelism/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/south-sudan-evangelism/",
+      "url": "https://sea-partners.org/category/south-sudan-evangelism/",
+      "name": "South Sudan Evangelism Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/south-sudan-evangelism/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/south-sudan-evangelism/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "South Sudan Evangelism"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/29",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=29"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 41,
+  "count": 33,
+  "description": "",
+  "link": "https://sea-partners.org/category/south-sudan-food-security/",
+  "name": "South Sudan Food Security",
+  "slug": "south-sudan-food-security",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>South Sudan Food Security Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/south-sudan-food-security/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"South Sudan Food Security Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/south-sudan-food-security/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-food-security\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-food-security\\/\",\"name\":\"South Sudan Food Security Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-food-security\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-food-security\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"South Sudan Food Security\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "South Sudan Food Security Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/south-sudan-food-security/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "South Sudan Food Security Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/south-sudan-food-security/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/south-sudan-food-security/",
+      "url": "https://sea-partners.org/category/south-sudan-food-security/",
+      "name": "South Sudan Food Security Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/south-sudan-food-security/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/south-sudan-food-security/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "South Sudan Food Security"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/41",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=41"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 45,
+  "count": 4,
+  "description": "",
+  "link": "https://sea-partners.org/category/south-sudan-healthcare/",
+  "name": "South Sudan Healthcare",
+  "slug": "south-sudan-healthcare",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>South Sudan Healthcare Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/south-sudan-healthcare/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"South Sudan Healthcare Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/south-sudan-healthcare/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-healthcare\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-healthcare\\/\",\"name\":\"South Sudan Healthcare Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-healthcare\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-healthcare\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"South Sudan Healthcare\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "South Sudan Healthcare Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/south-sudan-healthcare/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "South Sudan Healthcare Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/south-sudan-healthcare/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/south-sudan-healthcare/",
+      "url": "https://sea-partners.org/category/south-sudan-healthcare/",
+      "name": "South Sudan Healthcare Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/south-sudan-healthcare/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/south-sudan-healthcare/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "South Sudan Healthcare"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/45",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=45"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 30,
+  "count": 35,
+  "description": "",
+  "link": "https://sea-partners.org/category/south-sudan-news/",
+  "name": "South Sudan News",
+  "slug": "south-sudan-news",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>South Sudan News Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/south-sudan-news/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"South Sudan News Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/south-sudan-news/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-news\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-news\\/\",\"name\":\"South Sudan News Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-news\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-news\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"South Sudan News\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "South Sudan News Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/south-sudan-news/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "South Sudan News Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/south-sudan-news/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/south-sudan-news/",
+      "url": "https://sea-partners.org/category/south-sudan-news/",
+      "name": "South Sudan News Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/south-sudan-news/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/south-sudan-news/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "South Sudan News"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/30",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=30"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 44,
+  "count": 6,
+  "description": "",
+  "link": "https://sea-partners.org/category/south-sudan-peace/",
+  "name": "South Sudan Peace",
+  "slug": "south-sudan-peace",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>South Sudan Peace Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/south-sudan-peace/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"South Sudan Peace Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/south-sudan-peace/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-peace\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-peace\\/\",\"name\":\"South Sudan Peace Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-peace\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/south-sudan-peace\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"South Sudan Peace\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "South Sudan Peace Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/south-sudan-peace/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "South Sudan Peace Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/south-sudan-peace/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/south-sudan-peace/",
+      "url": "https://sea-partners.org/category/south-sudan-peace/",
+      "name": "South Sudan Peace Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/south-sudan-peace/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/south-sudan-peace/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "South Sudan Peace"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/44",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=44"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1,
+  "count": 32,
+  "description": "",
+  "link": "https://sea-partners.org/category/uncategorized/",
+  "name": "Uncategorized",
+  "slug": "uncategorized",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Uncategorized Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/uncategorized/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Uncategorized Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/uncategorized/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/uncategorized\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/uncategorized\\/\",\"name\":\"Uncategorized Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/uncategorized\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/uncategorized\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Uncategorized\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Uncategorized Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/uncategorized/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Uncategorized Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/uncategorized/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/uncategorized/",
+      "url": "https://sea-partners.org/category/uncategorized/",
+      "name": "Uncategorized Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/uncategorized/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/uncategorized/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Uncategorized"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/1",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=1"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 48,
+  "count": 3,
+  "description": "",
+  "link": "https://sea-partners.org/category/update/",
+  "name": "Update",
+  "slug": "update",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Update Archives - Sea Partners</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://sea-partners.org/category/update/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Update Archives - Sea Partners\" />\n<meta property=\"og:url\" content=\"https://sea-partners.org/category/update/\" />\n<meta property=\"og:site_name\" content=\"Sea Partners\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:site\" content=\"@SEAPartnersBoma\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/update\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/category\\/update\\/\",\"name\":\"Update Archives - Sea Partners\",\"isPartOf\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/update\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/sea-partners.org\\/category\\/update\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/sea-partners.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Update\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/sea-partners.org\\/#website\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"name\":\"Sea Partners\",\"description\":\"Serving and Educating People of South Sudan\",\"publisher\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/sea-partners.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/sea-partners.org\\/#organization\",\"name\":\"Sea Partners\",\"url\":\"https:\\/\\/sea-partners.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"contentUrl\":\"https:\\/\\/sea-partners.org\\/wp-content\\/uploads\\/2020\\/06\\/SEAP_Logo_edited-removebg.png\",\"width\":856,\"height\":488,\"caption\":\"Sea Partners\"},\"image\":{\"@id\":\"https:\\/\\/sea-partners.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/seapartners\",\"https:\\/\\/x.com\\/SEAPartnersBoma\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Update Archives - Sea Partners",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://sea-partners.org/category/update/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Update Archives - Sea Partners",
+   "og_url": "https://sea-partners.org/category/update/",
+   "og_site_name": "Sea Partners",
+   "twitter_card": "summary_large_image",
+   "twitter_site": "@SEAPartnersBoma",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://sea-partners.org/category/update/",
+      "url": "https://sea-partners.org/category/update/",
+      "name": "Update Archives - Sea Partners",
+      "isPartOf": {
+       "@id": "https://sea-partners.org/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://sea-partners.org/category/update/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://sea-partners.org/category/update/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sea-partners.org/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Update"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://sea-partners.org/#website",
+      "url": "https://sea-partners.org/",
+      "name": "Sea Partners",
+      "description": "Serving and Educating People of South Sudan",
+      "publisher": {
+       "@id": "https://sea-partners.org/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://sea-partners.org/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://sea-partners.org/#organization",
+      "name": "Sea Partners",
+      "url": "https://sea-partners.org/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://sea-partners.org/#/schema/logo/image/",
+       "url": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "contentUrl": "https://sea-partners.org/wp-content/uploads/2020/06/SEAP_Logo_edited-removebg.png",
+       "width": 856,
+       "height": 488,
+       "caption": "Sea Partners"
+      },
+      "image": {
+       "@id": "https://sea-partners.org/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/seapartners",
+       "https://x.com/SEAPartnersBoma"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories/48",
+     "targetHints": {
+      "allow": [
+       "GET",
+       "POST",
+       "PUT",
+       "PATCH",
+       "DELETE"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://sea-partners.org/wp-json/wp/v2/posts?categories=48"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

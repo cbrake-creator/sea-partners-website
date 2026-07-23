@@ -1,0 +1,3 @@
+# scraped archive is large + reproducible via scrape/scrape.py; media never committed
+content/media/
+.DS_Store
