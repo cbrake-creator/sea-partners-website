@@ -58,6 +58,13 @@ def localize_image(url: str) -> str | None:
     name = url.rsplit("/", 1)[-1]
     base = re.sub(r"-\d+x\d+(?=\.\w+$)", "", name)  # strip -300x225 style suffix
     src = MEDIA_SRC / base
+    if not src.exists():
+        # WP renames large originals to *-scaled.jpg; archive may only have that
+        stem, dot, ext = base.rpartition(".")
+        for alt in (f"{stem}-scaled.{ext}", f"{stem}.JPG-scaled.{ext}"):
+            if (MEDIA_SRC / alt).exists():
+                base, src = alt, MEDIA_SRC / alt
+                break
     result = None
     if src.exists():
         MEDIA_OUT.mkdir(parents=True, exist_ok=True)
