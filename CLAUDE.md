@@ -3,6 +3,13 @@
 Total redesign of sea-partners.org (SEA Partners — Donnie Brake's 501(c)(3) serving South Sudan).
 Built as a pitch: **never touch the live WP site.** Static site, GitHub Pages, shown to Donnie for approval.
 
+**Client hub:** Obsidian `[[SEA-Partners]]` — org facts, standing rules, open to-dos across
+both SEA Partners workstreams. Sibling repo: `cbrake-creator/breakthrough-deck` (private) —
+his missions presentation.
+
+**Live for review:** https://cbrake-creator.github.io/sea-partners-website/
+Sent to Donnie 2026-07-23. Pushing to `main` redeploys via the Pages Action.
+
 ## Ground rules
 - Live site is READ-ONLY. All GETs. The `dbrake` app password lives in macOS Keychain
   (`security find-generic-password -s sea-partners-wp-rest -a dbrake -w`) — never in this repo.
